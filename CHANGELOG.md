@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- 去掉指向已删文件的引用：记忆模型简介 `profile/meta/memory_model.md` 不存在，删除该句
+
 ### Changed
 
 - qtdata/new_media_operations_postmortem.md 迁移至 media/new_media_operations_postmortem.md（新媒体运营复盘归媒体主题）
