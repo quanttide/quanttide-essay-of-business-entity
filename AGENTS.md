@@ -159,7 +159,7 @@ git tag -a v1.0.0 -m "Release version 1.0.0"
 
 - 内容来源：从CHANGELOG提取
 - 使用标准分类：Added、Changed、Fixed、Removed
-- 遵循文档格式规范（参见docs/format.md）
+- 遵循文档格式规范（参见 quanttide-bylaw-of-document-engineering/format/index.md）
 - 避免使用引号装饰普通术语
 
 ### 标记规范
